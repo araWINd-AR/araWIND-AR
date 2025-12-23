@@ -9,8 +9,7 @@
 📫 You can reach me at aravindganipisetty@gmail.com
 
 
-
-🛠️ Tech Stack
+  🛠️ Tech Stack
 
 
 Languages: Python, SQL
@@ -21,7 +20,7 @@ Skills: Data Analysis, Automation Basics, Teaching & Mentoring
 
 Version Control: Git, GitHub
 
-📌 Featured Projects
+  📌 Featured Projects
 
 Here are some of the projects I’m actively working on or have completed:
 
