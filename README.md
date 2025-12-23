@@ -1,16 +1,20 @@
-## Hi there 👋
+👋 Hi, I’m Aravind Ganipisetty
+👀 I’m passionate about coding and teaching, with a strong interest in building practical and impactful solutions.
+🌱 I’m currently learning SQL, Power BI, and Python to strengthen my data and analytics skills.
+💞️ I’m open to collaborating on projects related to data analysis, automation, and beginner-friendly learning initiatives.
+📫 You can reach me at aravindganipisetty@gmail.com
 
-<!--
-**araWINd-AR/araWIND-AR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Tech Stack
 
-Here are some ideas to get you started:
+Languages: Python, SQL
+Data Tools: Power BI
+Skills: Data Analysis, Automation Basics, Teaching & Mentoring
+Version Control: Git, GitHub
+📌 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here are some of the projects I’m actively working on or have completed:
+
+📊 Data Analysis & SQL Projects
+📈 Power BI Dashboards
+🤖 Python-based Automation Scripts
+👉 Check out my pinned repositories below for more details.
